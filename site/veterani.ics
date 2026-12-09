@@ -1,0 +1,237 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pteasima//FlorbalCalendars//CS
+CALSCALE:GREGORIAN
+X-WR-CALNAME:SVKI Plzeň Veteráni
+X-WR-CALDESC:Zápasy SVKI Plzeň – Liga veteránů\, skupina 2\, 2026/27 
+ (zdroj: ceskyflorbal.cz)
+X-WR-TIMEZONE:Europe/Prague
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Prague
+X-LIC-LOCATION:Europe/Prague
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:match-1323694@florbalcalendars.pteasima.github.io
+DTSTAMP:20261209T102637Z
+LAST-MODIFIED:20261209T102637Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Prague:20261011T090000
+DTEND;TZID=Europe/Prague:20261011T103000
+SUMMARY:Veteráni: Kadaň – SVKI
+LOCATION:MSH Nýřany\, Železniční 1386\, Nýřany
+DESCRIPTION:Liga veteránů - skupina 2\, 2. kolo\nFBC DDM Kati Legends Kad
+ aň vs SVKI Plzeň\nVýsledek: 13:1\nhttps://www.ceskyflorbal.cz/match/det
+ ail/info/1323694
+URL:https://www.ceskyflorbal.cz/match/detail/info/1323694
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:match-1323699@florbalcalendars.pteasima.github.io
+DTSTAMP:20261209T102638Z
+LAST-MODIFIED:20261209T102638Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Prague:20261024T101000
+DTEND;TZID=Europe/Prague:20261024T114000
+SUMMARY:Veteráni: Mladá Boleslav – SVKI
+LOCATION:Unihoc Aréna Praha\, Zengrova 1741/2\, Praha
+DESCRIPTION:Liga veteránů - skupina 2\, 3. kolo\nAMIX Florbal MB vs SVKI 
+ Plzeň\nVýsledek: 12:7\nhttps://www.ceskyflorbal.cz/match/detail/info/132
+ 3699
+URL:https://www.ceskyflorbal.cz/match/detail/info/1323699
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:match-1323702@florbalcalendars.pteasima.github.io
+DTSTAMP:20261209T102639Z
+LAST-MODIFIED:20261209T102639Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Prague:20261024T134000
+DTEND;TZID=Europe/Prague:20261024T151000
+SUMMARY:Veteráni: SVKI – Lysá
+LOCATION:Unihoc Aréna Praha\, Zengrova 1741/2\, Praha
+DESCRIPTION:Liga veteránů - skupina 2\, 3. kolo\nSVKI Plzeň vs LEV LITOL
+ ICA LYSÁ\nVýsledek: 5:10\nhttps://www.ceskyflorbal.cz/match/detail/info/
+ 1323702
+URL:https://www.ceskyflorbal.cz/match/detail/info/1323702
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:match-1323708@florbalcalendars.pteasima.github.io
+DTSTAMP:20261209T102639Z
+LAST-MODIFIED:20261209T102639Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Prague:20261121T101000
+DTEND;TZID=Europe/Prague:20261121T114000
+SUMMARY:Veteráni: SVKI – Black Angels
+LOCATION:Multifunkční tělocvična Kosmonosy\, Luční 1326\, Kosmonosy
+DESCRIPTION:Liga veteránů - skupina 2\, 5. kolo\nSVKI Plzeň vs BLACK ANG
+ ELS\nVýsledek: 1:19\nhttps://www.ceskyflorbal.cz/match/detail/info/132370
+ 8
+URL:https://www.ceskyflorbal.cz/match/detail/info/1323708
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:match-1323711@florbalcalendars.pteasima.github.io
+DTSTAMP:20261209T102640Z
+LAST-MODIFIED:20261209T102640Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Prague:20261121T134000
+DTEND;TZID=Europe/Prague:20261121T151000
+SUMMARY:Veteráni: Tatran – SVKI
+LOCATION:Multifunkční tělocvična Kosmonosy\, Luční 1326\, Kosmonosy
+DESCRIPTION:Liga veteránů - skupina 2\, 5. kolo\nTatran Střešovice vs S
+ VKI Plzeň\nVýsledek: 11:2\nhttps://www.ceskyflorbal.cz/match/detail/info
+ /1323711
+URL:https://www.ceskyflorbal.cz/match/detail/info/1323711
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:match-1323730@florbalcalendars.pteasima.github.io
+DTSTAMP:20261209T102641Z
+LAST-MODIFIED:20261209T102641Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Veteráni: SVKI – Kadaň
+LOCATION:SH Kadaň\, U Stadionu 2028\, Kadaň
+DESCRIPTION:Liga veteránů - skupina 2\, 10. kolo\nSVKI Plzeň vs FBC DDM 
+ Kati Legends Kadaň\nČas zápasu zatím není zveřejněn.\nhttps://www.c
+ eskyflorbal.cz/match/detail/info/1323730
+URL:https://www.ceskyflorbal.cz/match/detail/info/1323730
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:match-1323732@florbalcalendars.pteasima.github.io
+DTSTAMP:20261209T102642Z
+LAST-MODIFIED:20261209T102642Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Veteráni: Česká Lípa – SVKI
+LOCATION:SH Kadaň\, U Stadionu 2028\, Kadaň
+DESCRIPTION:Liga veteránů - skupina 2\, 10. kolo\nFBC Medvědi Severu Če
+ ská Lípa vs SVKI Plzeň\nČas zápasu zatím není zveřejněn.\nhttps:/
+ /www.ceskyflorbal.cz/match/detail/info/1323732
+URL:https://www.ceskyflorbal.cz/match/detail/info/1323732
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:match-1323735@florbalcalendars.pteasima.github.io
+DTSTAMP:20261209T102642Z
+LAST-MODIFIED:20261209T102642Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Veteráni: Mladá Boleslav – SVKI
+LOCATION:STODOLA Aréna Střešovice\, Sibeliova 368/51\, Praha
+DESCRIPTION:Liga veteránů - skupina 2\, 11. kolo\nAMIX Florbal MB vs SVKI
+  Plzeň\nČas zápasu zatím není zveřejněn.\nhttps://www.ceskyflorbal.
+ cz/match/detail/info/1323735
+URL:https://www.ceskyflorbal.cz/match/detail/info/1323735
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:match-1323738@florbalcalendars.pteasima.github.io
+DTSTAMP:20261209T102643Z
+LAST-MODIFIED:20261209T102643Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Veteráni: SVKI – Lysá
+LOCATION:STODOLA Aréna Střešovice\, Sibeliova 368/51\, Praha
+DESCRIPTION:Liga veteránů - skupina 2\, 11. kolo\nSVKI Plzeň vs LEV LITO
+ LICA LYSÁ\nČas zápasu zatím není zveřejněn.\nhttps://www.ceskyflorb
+ al.cz/match/detail/info/1323738
+URL:https://www.ceskyflorbal.cz/match/detail/info/1323738
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:match-1323744@florbalcalendars.pteasima.github.io
+DTSTAMP:20261209T102647Z
+LAST-MODIFIED:20261209T102647Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Veteráni: SVKI – Black Angels
+LOCATION:Nová SH Mladá Boleslav\, Zalužanská 1457\, Mladá Boleslav
+DESCRIPTION:Liga veteránů - skupina 2\, 13. kolo\nSVKI Plzeň vs BLACK AN
+ GELS\nČas zápasu zatím není zveřejněn.\nhttps://www.ceskyflorbal.cz/
+ match/detail/info/1323744
+URL:https://www.ceskyflorbal.cz/match/detail/info/1323744
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:match-1323747@florbalcalendars.pteasima.github.io
+DTSTAMP:20261209T102648Z
+LAST-MODIFIED:20261209T102648Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Veteráni: Tatran – SVKI
+LOCATION:Nová SH Mladá Boleslav\, Zalužanská 1457\, Mladá Boleslav
+DESCRIPTION:Liga veteránů - skupina 2\, 13. kolo\nTatran Střešovice vs 
+ SVKI Plzeň\nČas zápasu zatím není zveřejněn.\nhttps://www.ceskyflor
+ bal.cz/match/detail/info/1323747
+URL:https://www.ceskyflorbal.cz/match/detail/info/1323747
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:match-1323753@florbalcalendars.pteasima.github.io
+DTSTAMP:20261209T102652Z
+LAST-MODIFIED:20261209T102652Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:Veteráni: SVKI – Future
+LOCATION:SH Chemik Lovosice\, Terezínská 1032/7\, Lovosice
+DESCRIPTION:Liga veteránů - skupina 2\, 15. kolo\nSVKI Plzeň vs SSK Futu
+ re\nČas zápasu zatím není zveřejněn.\nhttps://www.ceskyflorbal.cz/ma
+ tch/detail/info/1323753
+URL:https://www.ceskyflorbal.cz/match/detail/info/1323753
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:match-1323755@florbalcalendars.pteasima.github.io
+DTSTAMP:20261209T102653Z
+LAST-MODIFIED:20261209T102653Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:Veteráni: Lovosice – SVKI
+LOCATION:SH Chemik Lovosice\, Terezínská 1032/7\, Lovosice
+DESCRIPTION:Liga veteránů - skupina 2\, 15. kolo\nASK Lovosice - LFP vs S
+ VKI Plzeň\nČas zápasu zatím není zveřejněn.\nhttps://www.ceskyflorb
+ al.cz/match/detail/info/1323755
+URL:https://www.ceskyflorbal.cz/match/detail/info/1323755
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

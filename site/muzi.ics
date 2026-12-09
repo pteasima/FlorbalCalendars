@@ -1,0 +1,412 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pteasima//FlorbalCalendars//CS
+CALSCALE:GREGORIAN
+X-WR-CALNAME:SVKI Plzeň Muži
+X-WR-CALDESC:Zápasy SVKI Plzeň – Karlovarská a Plzeňská liga mužů 
+ 2026/27 (zdroj: ceskyflorbal.cz)
+X-WR-TIMEZONE:Europe/Prague
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Prague
+X-LIC-LOCATION:Europe/Prague
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:match-1317105@florbalcalendars.pteasima.github.io
+DTSTAMP:20261209T102617Z
+LAST-MODIFIED:20261209T102617Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Prague:20260905T120000
+DTEND;TZID=Europe/Prague:20260905T133000
+SUMMARY:Muži: SVKI – Domažlice
+LOCATION:SH ZŠ Čapkova Klatovy\, Čapkova 136\, Klatovy
+DESCRIPTION:Karlovarská a Plzeňská liga mužů\, 1. kolo\nSVKI Plzeň vs
+  SK Jiskra Domažlice B\nVýsledek: 2:10\nhttps://www.ceskyflorbal.cz/matc
+ h/detail/info/1317105
+URL:https://www.ceskyflorbal.cz/match/detail/info/1317105
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:match-1317110@florbalcalendars.pteasima.github.io
+DTSTAMP:20261209T102618Z
+LAST-MODIFIED:20261209T102618Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Prague:20260905T163000
+DTEND;TZID=Europe/Prague:20260905T180000
+SUMMARY:Muži: Rokycany – SVKI
+LOCATION:SH ZŠ Čapkova Klatovy\, Čapkova 136\, Klatovy
+DESCRIPTION:Karlovarská a Plzeňská liga mužů\, 1. kolo\nFBC ROKYCANY B
+  vs SVKI Plzeň\nVýsledek: 14:0\nhttps://www.ceskyflorbal.cz/match/detail
+ /info/1317110
+URL:https://www.ceskyflorbal.cz/match/detail/info/1317110
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:match-1317118@florbalcalendars.pteasima.github.io
+DTSTAMP:20261209T102619Z
+LAST-MODIFIED:20261209T102619Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Prague:20260927T133000
+DTEND;TZID=Europe/Prague:20260927T150000
+SUMMARY:Muži: SVKI – Sušice
+LOCATION:SH ZŠ Čapkova Klatovy\, Čapkova 136\, Klatovy
+DESCRIPTION:Karlovarská a Plzeňská liga mužů\, 3. kolo\nSVKI Plzeň vs
+  T.J. Sokol Sušice\nVýsledek: 3:3\nhttps://www.ceskyflorbal.cz/match/det
+ ail/info/1317118
+URL:https://www.ceskyflorbal.cz/match/detail/info/1317118
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:match-1317121@florbalcalendars.pteasima.github.io
+DTSTAMP:20261209T102620Z
+LAST-MODIFIED:20261209T102620Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Prague:20260927T163000
+DTEND;TZID=Europe/Prague:20260927T180000
+SUMMARY:Muži: Klatovy – SVKI
+LOCATION:SH ZŠ Čapkova Klatovy\, Čapkova 136\, Klatovy
+DESCRIPTION:Karlovarská a Plzeňská liga mužů\, 3. kolo\nSPORT CLUB Kla
+ tovy B vs SVKI Plzeň\nVýsledek: 7:1\nhttps://www.ceskyflorbal.cz/match/d
+ etail/info/1317121
+URL:https://www.ceskyflorbal.cz/match/detail/info/1317121
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:match-1317130@florbalcalendars.pteasima.github.io
+DTSTAMP:20261209T102621Z
+LAST-MODIFIED:20261209T102621Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Prague:20261011T123000
+DTEND;TZID=Europe/Prague:20261011T140000
+SUMMARY:Muži: Slavia Plzeň – SVKI
+LOCATION:SH ZŠ Starý Plzenec\, Masarykovo náměstí 54\, Starý Plzenec
+DESCRIPTION:Karlovarská a Plzeňská liga mužů\, 5. kolo\nFBŠ SLAVIA Pl
+ zeň Nedělní Řezané vs SVKI Plzeň\nVýsledek: 6:5\nhttps://www.ceskyf
+ lorbal.cz/match/detail/info/1317130
+URL:https://www.ceskyflorbal.cz/match/detail/info/1317130
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:match-1317132@florbalcalendars.pteasima.github.io
+DTSTAMP:20261209T102621Z
+LAST-MODIFIED:20261209T102621Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Prague:20261011T153000
+DTEND;TZID=Europe/Prague:20261011T170000
+SUMMARY:Muži: SVKI – Gorily Plzeň
+LOCATION:SH ZŠ Starý Plzenec\, Masarykovo náměstí 54\, Starý Plzenec
+DESCRIPTION:Karlovarská a Plzeňská liga mužů\, 5. kolo\nSVKI Plzeň vs
+  Dextrsport Gorily Plzeň Forsee C\nVýsledek: 0:11\nhttps://www.ceskyflor
+ bal.cz/match/detail/info/1317132
+URL:https://www.ceskyflorbal.cz/match/detail/info/1317132
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:match-1317146@florbalcalendars.pteasima.github.io
+DTSTAMP:20261209T102622Z
+LAST-MODIFIED:20261209T102622Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Prague:20261025T100000
+DTEND;TZID=Europe/Prague:20261025T113000
+SUMMARY:Muži: SVKI – Cheb
+LOCATION:MSH Nýřany\, Železniční 1386\, Nýřany
+DESCRIPTION:Karlovarská a Plzeňská liga mužů\, 8. kolo\nSVKI Plzeň vs
+  SC Florbal Cheb B\nVýsledek: 4:15\nhttps://www.ceskyflorbal.cz/match/det
+ ail/info/1317146
+URL:https://www.ceskyflorbal.cz/match/detail/info/1317146
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:match-1317151@florbalcalendars.pteasima.github.io
+DTSTAMP:20261209T102623Z
+LAST-MODIFIED:20261209T102623Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Prague:20261025T160000
+DTEND;TZID=Europe/Prague:20261025T173000
+SUMMARY:Muži: Nýřany – SVKI
+LOCATION:MSH Nýřany\, Železniční 1386\, Nýřany
+DESCRIPTION:Karlovarská a Plzeňská liga mužů\, 8. kolo\nFBC Nýřany B
+  vs SVKI Plzeň\nVýsledek: 8:3\nhttps://www.ceskyflorbal.cz/match/detail/
+ info/1317151
+URL:https://www.ceskyflorbal.cz/match/detail/info/1317151
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:match-1317160@florbalcalendars.pteasima.github.io
+DTSTAMP:20261209T102624Z
+LAST-MODIFIED:20261209T102624Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Prague:20261115T120000
+DTEND;TZID=Europe/Prague:20261115T133000
+SUMMARY:Muži: SVKI – Rokycany
+LOCATION:MSH Nýřany\, Železniční 1386\, Nýřany
+DESCRIPTION:Karlovarská a Plzeňská liga mužů\, 10. kolo\nSVKI Plzeň v
+ s FBC ROKYCANY B\nVýsledek: 2:12\nhttps://www.ceskyflorbal.cz/match/detai
+ l/info/1317160
+URL:https://www.ceskyflorbal.cz/match/detail/info/1317160
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:match-1317156@florbalcalendars.pteasima.github.io
+DTSTAMP:20261209T102625Z
+LAST-MODIFIED:20261209T102625Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Prague:20261115T163000
+DTEND;TZID=Europe/Prague:20261115T180000
+SUMMARY:Muži: Klatovy – SVKI
+LOCATION:MSH Nýřany\, Železniční 1386\, Nýřany
+DESCRIPTION:Karlovarská a Plzeňská liga mužů\, 10. kolo\nSPORT CLUB Kl
+ atovy vs SVKI Plzeň\nVýsledek: 16:4\nhttps://www.ceskyflorbal.cz/match/d
+ etail/info/1317156
+URL:https://www.ceskyflorbal.cz/match/detail/info/1317156
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:match-1317166@florbalcalendars.pteasima.github.io
+DTSTAMP:20261209T102626Z
+LAST-MODIFIED:20261209T102626Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Prague:20261205T123000
+DTEND;TZID=Europe/Prague:20261205T140000
+SUMMARY:Muži: Tachov – SVKI
+LOCATION:MSH Nýřany\, Železniční 1386\, Nýřany
+DESCRIPTION:Karlovarská a Plzeňská liga mužů\, 11. kolo\nFlorbal Tacho
+ v B vs SVKI Plzeň\nVýsledek: 10:5\nhttps://www.ceskyflorbal.cz/match/det
+ ail/info/1317166
+URL:https://www.ceskyflorbal.cz/match/detail/info/1317166
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:match-1317170@florbalcalendars.pteasima.github.io
+DTSTAMP:20261209T102627Z
+LAST-MODIFIED:20261209T102627Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Prague:20261205T153000
+DTEND;TZID=Europe/Prague:20261205T170000
+SUMMARY:Muži: SVKI – Stod
+LOCATION:MSH Nýřany\, Železniční 1386\, Nýřany
+DESCRIPTION:Karlovarská a Plzeňská liga mužů\, 11. kolo\nSVKI Plzeň v
+ s DDM Stod\nVýsledek: 1:4\nhttps://www.ceskyflorbal.cz/match/detail/info/
+ 1317170
+URL:https://www.ceskyflorbal.cz/match/detail/info/1317170
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:match-1317175@florbalcalendars.pteasima.github.io
+DTSTAMP:20261209T102627Z
+LAST-MODIFIED:20261209T102627Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Prague:20270103T090000
+DTEND;TZID=Europe/Prague:20270103T103000
+SUMMARY:Muži: SVKI – Sokolov
+LOCATION:HK Rokycany\, Josefa Růžičky 1110\, Rokycany
+DESCRIPTION:Karlovarská a Plzeňská liga mužů\, 13. kolo\nSVKI Plzeň v
+ s Florbal Sokolov\nhttps://www.ceskyflorbal.cz/match/detail/info/1317175
+URL:https://www.ceskyflorbal.cz/match/detail/info/1317175
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:match-1317178@florbalcalendars.pteasima.github.io
+DTSTAMP:20261209T102628Z
+LAST-MODIFIED:20261209T102628Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Prague:20270103T133000
+DTEND;TZID=Europe/Prague:20270103T150000
+SUMMARY:Muži: Domažlice – SVKI
+LOCATION:HK Rokycany\, Josefa Růžičky 1110\, Rokycany
+DESCRIPTION:Karlovarská a Plzeňská liga mužů\, 13. kolo\nSK Jiskra Dom
+ ažlice B vs SVKI Plzeň\nhttps://www.ceskyflorbal.cz/match/detail/info/13
+ 17178
+URL:https://www.ceskyflorbal.cz/match/detail/info/1317178
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:match-1317194@florbalcalendars.pteasima.github.io
+DTSTAMP:20261209T102629Z
+LAST-MODIFIED:20261209T102629Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Muži: SVKI – Slavia Plzeň
+LOCATION:MSH Nýřany\, Železniční 1386\, Nýřany
+DESCRIPTION:Karlovarská a Plzeňská liga mužů\, 16. kolo\nSVKI Plzeň v
+ s FBŠ SLAVIA Plzeň Nedělní Řezané\nČas zápasu zatím není zveřej
+ něn.\nhttps://www.ceskyflorbal.cz/match/detail/info/1317194
+URL:https://www.ceskyflorbal.cz/match/detail/info/1317194
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:match-1317200@florbalcalendars.pteasima.github.io
+DTSTAMP:20261209T102629Z
+LAST-MODIFIED:20261209T102629Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Muži: Stod – SVKI
+LOCATION:MSH Nýřany\, Železniční 1386\, Nýřany
+DESCRIPTION:Karlovarská a Plzeňská liga mužů\, 16. kolo\nDDM Stod vs S
+ VKI Plzeň\nČas zápasu zatím není zveřejněn.\nhttps://www.ceskyflorb
+ al.cz/match/detail/info/1317200
+URL:https://www.ceskyflorbal.cz/match/detail/info/1317200
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:match-1317213@florbalcalendars.pteasima.github.io
+DTSTAMP:20261209T102630Z
+LAST-MODIFIED:20261209T102630Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:Muži: SVKI – Nýřany
+LOCATION:Městská SH Tachov\, Pobřežní 1656\, Tachov
+DESCRIPTION:Karlovarská a Plzeňská liga mužů\, 19. kolo\nSVKI Plzeň v
+ s FBC Nýřany B\nČas zápasu zatím není zveřejněn.\nhttps://www.cesk
+ yflorbal.cz/match/detail/info/1317213
+URL:https://www.ceskyflorbal.cz/match/detail/info/1317213
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:match-1317215@florbalcalendars.pteasima.github.io
+DTSTAMP:20261209T102631Z
+LAST-MODIFIED:20261209T102631Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:Muži: Sušice – SVKI
+LOCATION:Městská SH Tachov\, Pobřežní 1656\, Tachov
+DESCRIPTION:Karlovarská a Plzeňská liga mužů\, 19. kolo\nT.J. Sokol Su
+ šice vs SVKI Plzeň\nČas zápasu zatím není zveřejněn.\nhttps://www.
+ ceskyflorbal.cz/match/detail/info/1317215
+URL:https://www.ceskyflorbal.cz/match/detail/info/1317215
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:match-1317224@florbalcalendars.pteasima.github.io
+DTSTAMP:20261209T102632Z
+LAST-MODIFIED:20261209T102632Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Muži: Gorily Plzeň – SVKI
+LOCATION:SH města Plzně Krašovská\, Krašovská 2333/32\, Plzeň
+DESCRIPTION:Karlovarská a Plzeňská liga mužů\, 21. kolo\nDextrsport Go
+ rily Plzeň Forsee C vs SVKI Plzeň\nČas zápasu zatím není zveřejněn
+ .\nhttps://www.ceskyflorbal.cz/match/detail/info/1317224
+URL:https://www.ceskyflorbal.cz/match/detail/info/1317224
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:match-1317227@florbalcalendars.pteasima.github.io
+DTSTAMP:20261209T102632Z
+LAST-MODIFIED:20261209T102632Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Muži: SVKI – Klatovy
+LOCATION:SH města Plzně Krašovská\, Krašovská 2333/32\, Plzeň
+DESCRIPTION:Karlovarská a Plzeňská liga mužů\, 21. kolo\nSVKI Plzeň v
+ s SPORT CLUB Klatovy B\nČas zápasu zatím není zveřejněn.\nhttps://ww
+ w.ceskyflorbal.cz/match/detail/info/1317227
+URL:https://www.ceskyflorbal.cz/match/detail/info/1317227
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:match-1317242@florbalcalendars.pteasima.github.io
+DTSTAMP:20261209T102633Z
+LAST-MODIFIED:20261209T102633Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:Muži: Sokolov – SVKI
+LOCATION:ZŠ Františkovy Lázně\, Česká 39/1\, Františkovy Lázně
+DESCRIPTION:Karlovarská a Plzeňská liga mužů\, 24. kolo\nFlorbal Sokol
+ ov vs SVKI Plzeň\nČas zápasu zatím není zveřejněn.\nhttps://www.ces
+ kyflorbal.cz/match/detail/info/1317242
+URL:https://www.ceskyflorbal.cz/match/detail/info/1317242
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:match-1317245@florbalcalendars.pteasima.github.io
+DTSTAMP:20261209T102634Z
+LAST-MODIFIED:20261209T102634Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:Muži: SVKI – Tachov
+LOCATION:ZŠ Františkovy Lázně\, Česká 39/1\, Františkovy Lázně
+DESCRIPTION:Karlovarská a Plzeňská liga mužů\, 24. kolo\nSVKI Plzeň v
+ s Florbal Tachov B\nČas zápasu zatím není zveřejněn.\nhttps://www.ce
+ skyflorbal.cz/match/detail/info/1317245
+URL:https://www.ceskyflorbal.cz/match/detail/info/1317245
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:match-1405214@florbalcalendars.pteasima.github.io
+DTSTAMP:20261209T102635Z
+LAST-MODIFIED:20261209T102635Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Muži: SVKI – Klatovy
+LOCATION:SH Kašperské Hory\, Vimperská 230\, Kašperské Hory
+DESCRIPTION:Karlovarská a Plzeňská liga mužů\, 26. kolo\nSVKI Plzeň v
+ s SPORT CLUB Klatovy\nČas zápasu zatím není zveřejněn.\nhttps://www.
+ ceskyflorbal.cz/match/detail/info/1405214
+URL:https://www.ceskyflorbal.cz/match/detail/info/1405214
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:match-1405217@florbalcalendars.pteasima.github.io
+DTSTAMP:20261209T102635Z
+LAST-MODIFIED:20261209T102635Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Muži: Cheb – SVKI
+LOCATION:SH Kašperské Hory\, Vimperská 230\, Kašperské Hory
+DESCRIPTION:Karlovarská a Plzeňská liga mužů\, 26. kolo\nSC Florbal Ch
+ eb B vs SVKI Plzeň\nČas zápasu zatím není zveřejněn.\nhttps://www.c
+ eskyflorbal.cz/match/detail/info/1405217
+URL:https://www.ceskyflorbal.cz/match/detail/info/1405217
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
