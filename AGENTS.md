@@ -13,6 +13,7 @@ Read it before changing the generator, and keep it true when you change behaviou
 - `generate.py`: fetches the fixtures, updates `data/<feed>.json`, renders `site/<feed>.ics`.
   `python generate.py --offline` only re-renders from the stored data.
 - `data/`: stored matches per feed. It is the state the generator needs to detect cancelled matches. Never edit by hand.
+- `publish.sh`: the scheduled refresh (clone, generate, commit if changed, push).
 - `site/`: what GitHub Pages serves (`muzi.ics`, `veterani.ics`, `index.html`). The `.ics` files are generated; never edit them by hand.
 - `tests/`: `pip install -r requirements-dev.txt && python -m pytest -q`. Fixtures are trimmed real pages.
 
@@ -38,10 +39,9 @@ and the PR description with a `Requested-by: <BotName>` trailer.
 Defaults per the owner's Dev baseline (auto-delete head branches, squash merges only, a `main` ruleset that
 blocks force-push and deletion with owner bypass, CI token read-only), with these deviations:
 
-- **`Update.yml` has `contents: write`.** It commits the regenerated `data/` and `site/` when the content changed;
-  that history and stored state are how cancelled matches are detected (docs/Sources.md). It runs only on the
-  6-hourly schedule and manual dispatch, never on pull requests. `Ci.yml` keeps a read-only token.
+- **`Update.yml` has `contents: write`** (to commit regenerated `data/` and `site/`). It is manual-dispatch only,
+  because ceskyflorbal.cz answers 403 to GitHub runners (docs/Sources.md, "Why not a scheduled Action"). The real
+  scheduler is `publish.sh` on the owner's box, every 6 hours; its push triggers `Deploy.yml`. `Ci.yml` and `Deploy.yml` keep read-only tokens.
 - **Bootstrap commits went straight to `main`** because the repo was new (2026-12-09).
-- **Pages is deployed by `Update.yml` (workflow build type)**, not from a branch, so a feed is live exactly when the run that
-  generated it finishes.
-- The ruleset does not require pull requests: the scheduled Action pushes to `main` directly.
+- **Pages is deployed by `Deploy.yml` (workflow build type)** on every push that changes `site/`, not from a branch.
+- The ruleset does not require pull requests: the box's `publish.sh` pushes to `main` directly (as the owner).

@@ -1,7 +1,10 @@
+# Regenerates the feeds on a GitHub runner. As of 2026-12-09 ceskyflorbal.cz answers 403 to GitHub's
+# runner IPs (two runs), so the scheduled refresh runs on the owner's box instead (publish.sh, see
+# AGENTS.md). This workflow stays as a manual option for when the block is lifted: add
+#   schedule: [{cron: "17 */6 * * *"}]
+# under `on:` to make it the scheduler again.
 name: Update feeds
 on:
-  schedule:
-    - cron: "17 */6 * * *"   # every 6 hours, minute 17 to avoid the top-of-hour queue
   workflow_dispatch:
 concurrency:
   group: update-feeds
@@ -16,33 +19,16 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - run: pip install -r requirements-dev.txt
       - run: python generate.py
-      - name: Validate before publishing
-        run: |
-          pip install -r requirements-dev.txt
-          python -m pytest -q
-      - name: Commit only if the content changed
+      - run: python -m pytest -q
+      - name: Commit only if the content changed (the push triggers Deploy.yml)
         run: |
           git add data site
           if git diff --cached --quiet; then
-            echo "No change in the fixtures."
+            echo "No change."
           else
             git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
-              commit -m "Update feeds from ceskyflorbal.cz (scheduled run)"
+              commit -m "Update feeds from ceskyflorbal.cz"
             git push origin HEAD:main
           fi
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: site
-  deploy:
-    needs: update
-    runs-on: ubuntu-latest
-    permissions:
-      pages: write
-      id-token: write
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - id: deployment
-        uses: actions/deploy-pages@v4

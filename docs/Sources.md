@@ -49,11 +49,17 @@ with `STATUS:CANCELLED` and the title prefix `ZRUŠENO –`, so people who alrea
 Matches that were cancelled before this repo existed (three Veteráni matches in 2026/27: Česká Lípa on
 2026-10-11, Future and Lovosice on 2026-11-15) are not listed at all, since nobody subscribed then.
 
-## Why the Action may write to the repository
+## Why not a scheduled Action (blocked source)
 
-`AGENTS.md` ("Repo settings") says CI uses a read-only token. `Update.yml` is the exception: it commits the
-regenerated `data/` and `site/` (history of what changed, and the stored state is how cancellations are
-detected). It runs on a schedule and on manual dispatch only, never on pull requests, and `Ci.yml` stays read-only.
+The first design was a 6-hourly GitHub Action. On 2026-12-09 both runs (a scheduled-style dispatch and one retry)
+failed with `HTTP 403 Forbidden` from ceskyflorbal.cz on the first request, while the same script works from
+the owner's box. So ceskyflorbal.cz refuses GitHub runner IPs. The refresh therefore runs on the owner's box
+(`publish.sh`, scheduled every 6 hours by the assistant that owns the repo); its push to `main` triggers
+`Deploy.yml`, which publishes `site/` to Pages with a read-only token.
+
+`Update.yml` remains as a manual option for the day the block is lifted. It needs `contents: write` to commit the
+regenerated `data/` and `site/`; it is dispatch-only and never runs on pull requests. `Ci.yml` and `Deploy.yml`
+are read-only (Deploy has only the Pages permissions).
 
 ## Feed hints
 
