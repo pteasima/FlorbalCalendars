@@ -108,32 +108,31 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:match-1323730@florbalcalendars.pteasima.github.io
-DTSTAMP:20261209T102641Z
-LAST-MODIFIED:20261209T102641Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270124
-DTEND;VALUE=DATE:20270125
+DTSTAMP:20261219T091123Z
+LAST-MODIFIED:20261219T091123Z
+SEQUENCE:1
+DTSTART;TZID=Europe/Prague:20270124T090000
+DTEND;TZID=Europe/Prague:20270124T103000
 SUMMARY:Veteráni: SVKI – Kadaň
 LOCATION:SH Kadaň\, U Stadionu 2028\, Kadaň
 DESCRIPTION:Liga veteránů - skupina 2\, 10. kolo\nSVKI Plzeň vs FBC DDM 
- Kati Legends Kadaň\nČas zápasu zatím není zveřejněn.\nhttps://www.c
- eskyflorbal.cz/match/detail/info/1323730
+ Kati Legends Kadaň\nhttps://www.ceskyflorbal.cz/match/detail/info/1323730
 URL:https://www.ceskyflorbal.cz/match/detail/info/1323730
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:match-1323732@florbalcalendars.pteasima.github.io
-DTSTAMP:20261209T102642Z
-LAST-MODIFIED:20261209T102642Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270124
-DTEND;VALUE=DATE:20270125
+DTSTAMP:20261219T091124Z
+LAST-MODIFIED:20261219T091124Z
+SEQUENCE:1
+DTSTART;TZID=Europe/Prague:20270124T114000
+DTEND;TZID=Europe/Prague:20270124T131000
 SUMMARY:Veteráni: Česká Lípa – SVKI
 LOCATION:SH Kadaň\, U Stadionu 2028\, Kadaň
 DESCRIPTION:Liga veteránů - skupina 2\, 10. kolo\nFBC Medvědi Severu Če
- ská Lípa vs SVKI Plzeň\nČas zápasu zatím není zveřejněn.\nhttps:/
- /www.ceskyflorbal.cz/match/detail/info/1323732
+ ská Lípa vs SVKI Plzeň\nhttps://www.ceskyflorbal.cz/match/detail/info/1
+ 323732
 URL:https://www.ceskyflorbal.cz/match/detail/info/1323732
 STATUS:CONFIRMED
 TRANSP:OPAQUE

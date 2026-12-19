@@ -86,14 +86,14 @@
   "competition": "Liga veteránů - skupina 2",
   "date": "2027-01-24",
   "hall": "SH Kadaň",
-  "hash": "1b44badd1e4a",
+  "hash": "a75a13175179",
   "home_full": "SVKI Plzeň",
   "id": "1323730",
   "result": "",
   "round": "10. kolo",
-  "sequence": 0,
-  "time": "",
-  "updated": "20261209T102641Z"
+  "sequence": 1,
+  "time": "09:00",
+  "updated": "20261219T091123Z"
  },
  "1323732": {
   "address": "U Stadionu 2028, Kadaň",
@@ -102,14 +102,14 @@
   "competition": "Liga veteránů - skupina 2",
   "date": "2027-01-24",
   "hall": "SH Kadaň",
-  "hash": "57e012c4323f",
+  "hash": "54b3991bc664",
   "home_full": "FBC Medvědi Severu Česká Lípa",
   "id": "1323732",
   "result": "",
   "round": "10. kolo",
-  "sequence": 0,
-  "time": "",
-  "updated": "20261209T102642Z"
+  "sequence": 1,
+  "time": "11:40",
+  "updated": "20261219T091124Z"
  },
  "1323735": {
   "address": "Sibeliova 368/51, Praha",
