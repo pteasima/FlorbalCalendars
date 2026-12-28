@@ -4,6 +4,10 @@ on:
     branches: [main]
     paths: ["site/**"]
   workflow_dispatch:
+concurrency:
+  group: deploy-pages
+  cancel-in-progress: false
+  queue: max
 permissions:
   contents: read
 jobs:
